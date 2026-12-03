@@ -1,12 +1,37 @@
+# Dependencies
 node_modules/
+**/node_modules/
+
+# Build output
 dist/
+**/dist/
+.vite/
+**/.vite/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Logs
 *.log
+
+# OS files
 .DS_Store
-client/dist/
-server/dist/
-.vite/
-drizzle/meta/*.snapshot.json
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Neon local configuration
 .neon
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.backup
+
+# IDE
+.idea/
+.vscode/
